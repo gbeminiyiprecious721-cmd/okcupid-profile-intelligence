@@ -13,7 +13,7 @@ Can the words in a dating profile tell us how someone lives? This project answer
 
 ### [Launch the live application](https://profile-intelligence.onrender.com)
 
-The site runs on a free hosting plan. If nobody has visited for a while, the first page can take around 80 seconds to wake up. After that it responds in a fraction of a second.
+The site runs on a free hosting plan. If nobody has visited for a while, the first page can take up to two minutes to wake up (tested at about 90 and 115 seconds). After that it responds in a fraction of a second.
 
 [![Profile Intelligence home page, with the headline figures from the research](assets/readme/hero-home.png)](https://profile-intelligence.onrender.com)
 
@@ -185,7 +185,7 @@ The application runs at [profile-intelligence.onrender.com](https://profile-inte
 * **Same results as the validated research environment.** 60 live searches returned rankings and scores identical to the locally validated results.
 * **Hardened for the public.** Strict content security policy and HSTS, 30 searches a minute per visitor, a cap on how many searches run at once to protect the small server, safe error messages that never repeat what was sent, and a scan of the final image that found no private data or credentials.
 * **Tested.** 23 production smoke checks pass over HTTPS, and automated accessibility scans pass for WCAG A and AA. Manual screen reader testing has not been done yet.
-* **Free plan behaviour.** The service sleeps when idle, so a first visit after a quiet period takes about 80 seconds. A warm search takes around 0.3 seconds.
+* **Free plan behaviour.** The service sleeps when idle, so a first visit after a quiet period takes up to two minutes (tested at about 90 and 115 seconds). A warm search takes around 0.3 seconds.
 
 ## Future improvements
 
